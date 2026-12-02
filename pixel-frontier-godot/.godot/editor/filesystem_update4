@@ -1,0 +1,5 @@
+res://scripts/core/main.gd
+res://scripts/entities/bullet.gd
+res://scripts/entities/enemy_drone.gd
+res://scripts/entities/player.gd
+res://scripts/core/hud.gd

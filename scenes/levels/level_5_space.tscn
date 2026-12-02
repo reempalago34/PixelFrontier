@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/levels/base_level.tscn" id="1_base"]
+
+[node name="Level5Space" instance=ExtResource("1_base")]
+level_index = 4
+level_name = "Estación Orbital"
+gravity_scale = 0.35
